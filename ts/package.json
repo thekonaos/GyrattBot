@@ -1,0 +1,11 @@
+{
+  "name": "gyrattbot-cli",
+  "version": "0.1.0",
+  "description": "GyrattBot CLI — Solana launch scanner",
+  "scripts": { "scan": "ts-node cli.ts" },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "ts-node": "^10.9.0",
+    "@types/node": "^20.0.0"
+  }
+}
